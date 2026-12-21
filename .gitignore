@@ -18,12 +18,15 @@ dist/*
 .project
 .classpath
 .c9/
+.vscode
 *.launch
 .settings/
 *.sublime-workspace
 
 # IDE - VSCode
 *.code-workspace
+/.vscode
+.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -51,4 +54,3 @@ Thumbs.db
 
 # compiled templates
 src/app/homepage/pages/**/*.html
-config.bat
